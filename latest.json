@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "7.1",
-  "notes": "SatManager V7.1\n- Kézi programverzió-ellenőrzés a Beállítások / Névjegy oldalon.\n- Opcionális, háttérben végzett ellenőrzés indításkor.\n- Kiadási megjegyzések és ellenőrzött csomagletöltés.\n- Letöltés előtti teljes saját adatmentés; az előző telepítés megmarad.\n- Bővített magyar súgó.\n- EPG írásvédelem: nincs tetszőleges telepítés, szerkesztés, EPG-szinkronizálás vagy régi konfiguráció export. Kizárólag jóváhagyott, rögzített profil állítható vissza.\n- A tényleges beltéri EPG és a bevált források csak olvasható diagnosztikája.\n- A működő FreeEPG és Rytec-védelmi telepítők elkülönített fejlesztői megőrzése; nincs automatikus box-módosítás. A rögzített helyreállító csak kézi jóváhagyás után fut.\n\n- A rögzített EPG-helyreállítás saját beépített SSH-klienssel, grafikus jelszó- és kulcskezeléssel fut; nincs CMD vagy külső SSH-függőség. A bevált beltéri helyreállító csomag változatlan.\n",
-  "size": 90400658,
-  "sha256": "9d0f624bf2622030f1c3255ebbf5f86e2e64644373d7e0d4c6d6c979a875cd3b"
+  "version": "7.3",
+  "notes": "SatManager V7.3 – automatikus programfrissítés tesztje\nKizárólag verziószám- és csomagolási módosítás; a V7.2 működése, EPG és SSH-helyreállítása változatlan.\nA frissítés csak a program EXE-jét és az új, verziózott futtatókörnyezetet telepíti. A helyi felhasználói adatokhoz nem ír és nem készít róluk másolatot. A korábbi programverzió megmarad.\n",
+  "size": 102440195,
+  "sha256": "1eaebbedb6aaa28c1e66e10b586736abf1efd61f7c19910bc4caf389b4f916b2"
 }
