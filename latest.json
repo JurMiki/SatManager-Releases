@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "7.3",
-  "notes": "SatManager V7.3 – automatikus programfrissítés tesztje\nKizárólag verziószám- és csomagolási módosítás; a V7.2 működése, EPG és SSH-helyreállítása változatlan.\nA frissítés csak a program EXE-jét és az új, verziózott futtatókörnyezetet telepíti. A helyi felhasználói adatokhoz nem ír és nem készít róluk másolatot. A korábbi programverzió megmarad.\n",
-  "size": 102440195,
-  "sha256": "1eaebbedb6aaa28c1e66e10b586736abf1efd61f7c19910bc4caf389b4f916b2"
+  "version": "7.4",
+  "notes": "SatManager V7.4 – online műholdas forrásletöltés javítása\nA platform tanúsítványtárának TLS-ellenőrzési hibája esetén egyszeri próba a csomagolt Mozilla CA-tárral; mindkét esetben kötelező a tanúsítvány- és hosztnév-ellenőrzés.\nA korábbi EPG-helyreállító és SSH-kapcsolat kódja, a feltöltés, beállítások, programfrissítő és egyéb modulok változatlanok.\n2026.12.28. – Egyetlen Magyar EPG telepítése / helyreállítása gomb.\nA Viasat 3, Viasat 6, AXN Crime, AXN CE javítása a két beltérin élesben bevált FreeEPG kiegészítővel. A helyesen működő alapot nem állítja vissza; eltérő/hiányzó alaphoz a jóváhagyott helyreállító változatlanul fut, majd a négy csatorna kiegészítése.\nA pontos 11 forrás és beállítási útmutató az F1 súgóban és a felhasználói OLVASS_EL.txt-ben.\n",
+  "size": 99915405,
+  "sha256": "0d51a38171cb358c5cf8acc9dc241c613cc78bb71c785400315c6ae09455bb26"
 }
