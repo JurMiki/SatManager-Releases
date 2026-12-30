@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "7.4",
-  "notes": "SatManager V7.4 – online műholdas forrásletöltés javítása\nA platform tanúsítványtárának TLS-ellenőrzési hibája esetén egyszeri próba a csomagolt Mozilla CA-tárral; mindkét esetben kötelező a tanúsítvány- és hosztnév-ellenőrzés.\nA korábbi EPG-helyreállító és SSH-kapcsolat kódja, a feltöltés, beállítások, programfrissítő és egyéb modulok változatlanok.\n2026.12.28. – Egyetlen Magyar EPG telepítése / helyreállítása gomb.\nA Viasat 3, Viasat 6, AXN Crime, AXN CE javítása a két beltérin élesben bevált FreeEPG kiegészítővel. A helyesen működő alapot nem állítja vissza; eltérő/hiányzó alaphoz a jóváhagyott helyreállító változatlanul fut, majd a négy csatorna kiegészítése.\nA pontos 11 forrás és beállítási útmutató az F1 súgóban és a felhasználói OLVASS_EL.txt-ben.\n",
-  "size": 99915405,
-  "sha256": "0d51a38171cb358c5cf8acc9dc241c613cc78bb71c785400315c6ae09455bb26"
+  "version": "7.5",
+  "notes": "SatManager V7.5 – magyar EPG javítás (2026.12.30.)\nAz EPGShare korhatárjelző HTML-kódját automatikusan eltávolítja a műsorcímekből.\nA magyar FreeEPG hiányos csatornáihoz ellenőrzött Open-EPG tartalékforrást használ; a Canal+ Action HD/SD az Open-EPG-ből, időeltolás nélkül frissül.\nA nappali beltérin élesben bevált javító ugyanazon Magyar EPG telepítése / helyreállítása gombbal telepíthető. A működő alapot és négycsatornás kiegészítést megőrzi; új telepítésnél a magyar alapletöltés is használja a tartalékforrást.\nA helyi felhasználói adatokhoz, csatornalistához, piconokhoz, epg.dat-hoz, a programfrissítőhöz és a többi funkcióhoz nincs módosítás. A PC programfrissítés nem ír automatikusan a beltérire.\nA pontos 11 forrás és beltéri beállítások az F1 súgóban találhatók.\n",
+  "size": 102604972,
+  "sha256": "c0694f3ea6737b55caec8ee5d4269b7839018179878dfde6d6c6b9546a3b6ccf"
 }
